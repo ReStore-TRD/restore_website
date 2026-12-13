@@ -11,7 +11,29 @@ export const GET_VOLUNTEER_SIGNUP_QUERY = gql`
 export const GET_ALL_ABOUT_SECTIONS_QUERY = gql`
   query GetAllAboutSectionsQuery {
     aboutpage {
-      aboutsection {
+      aboutsections {
+        id
+        sectionTitle
+        sectionText
+        sectionImage {
+          id
+          imagelink
+          image {
+            url
+            alt
+            width
+            height
+          }
+        }
+      }
+    }
+  }
+`;
+
+export const GET_ALL_LANDING_PAGE_SECTIONS_QUERY = gql`
+  query GetAllLandingPageSectionsQuery {
+    landingpage {
+      landingpagesections{
         id
         sectionTitle
         sectionText

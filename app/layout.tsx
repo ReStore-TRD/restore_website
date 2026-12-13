@@ -28,8 +28,12 @@ export default async function RootLayout({
   const response: { volunteerSignup: VolunteerSignup | null } =
     await performRequest({
       query: GET_VOLUNTEER_SIGNUP_QUERY,
-      revalidate: 0,
+      revalidate: 30,
+    }).catch((error: unknown) => {
+       console.error("Failed to load volunteer signup link:", error);
+       return { volunteerSignup: null };
     });
+    
   const linkUrl = response.volunteerSignup?.linkUrl ?? null;
 
   return (

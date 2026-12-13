@@ -28,7 +28,7 @@ async function About() {
 
   const quotes: VolunteerQuote[] = quotesResponse.allVolunteerQuotes;
   
-  const aboutSections: AboutSection[] = aboutSectionsResponse.aboutpage?.aboutsection ?? [];
+  const aboutSections: AboutSection[] = aboutSectionsResponse.aboutpage?.aboutsections ?? [];
 
   const imageUrls: CarouselImage[] = res.allImageGalleries[0].carouselContent;
 

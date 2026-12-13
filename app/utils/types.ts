@@ -2,7 +2,7 @@ export interface VolunteerSignup {
   linkUrl: string | null;
 }
 
-export interface AboutSection {
+export interface ContentSectionData {
   id: string;
   sectionTitle: string | null;
   sectionText: string | null;
@@ -17,6 +17,8 @@ export interface AboutSection {
     } | null;
   }[];
 }
+
+export type AboutSection = ContentSectionData;
 
 export interface ProjectGroup {
   projectName: string;
