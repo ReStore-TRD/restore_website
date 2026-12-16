@@ -1,3 +1,25 @@
+export interface VolunteerSignup {
+  linkUrl: string | null;
+}
+
+export interface ContentSectionData {
+  id: string;
+  sectionTitle: string | null;
+  sectionText: string | null;
+  sectionImage: {
+    id: string;
+    imagelink: string | null;
+    image: {
+      url: string;
+      alt: string | null;
+      width: number | null;
+      height: number | null;
+    } | null;
+  }[];
+}
+
+export type AboutSection = ContentSectionData;
+
 export interface ProjectGroup {
   projectName: string;
   projectDescription: string;
